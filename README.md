@@ -55,7 +55,7 @@ All services communicate through a custom bridge network (`app-network`).
 
 ```bash
 # Clone or download the repository
-git clone <your-repository-url>
+git clone https://github.com/sardarvali/Docker-WebApp.git
 cd lpu-webapp
 ```
 
